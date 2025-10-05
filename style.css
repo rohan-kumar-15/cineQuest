@@ -284,3 +284,127 @@ body{
         display:none;
     }
 }
+
+/* Footer */
+.footer {
+    background-color: #111;
+    color: #fff;
+    padding: 60px 40px 20px 40px;
+    font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-column h3 {
+    font-size: 26px;
+    color: red;
+    margin-bottom: 15px;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #00a226;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.social-icons a {
+    color: #ccc;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #00a226;
+}
+
+/* Newsletter */
+.newsletter {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.newsletter-input {
+    width: 80%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.newsletter-btn {
+    padding: 8px 15px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: #00a226;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.newsletter-btn:hover {
+    background-color: #028a1d;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #888;
+}
+
+/* Responsive Footer */
+@media only screen and (max-width: 992px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-column {
+        margin-bottom: 25px;
+    }
+    .newsletter-input {
+        width: 100%;
+    }
+}
